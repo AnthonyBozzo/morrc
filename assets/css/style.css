@@ -435,3 +435,61 @@ pre.protocol{white-space:pre-wrap;background:#f8fafc;border:1px solid var(--line
   .tr-scroll{overflow:visible}
   .kpi{padding:6px 10px}.kpi b{font-size:16px}
 }
+
+/* Staff schedule feedback (public form + admin review) */
+.req{color:var(--red);font-weight:700}
+.opt{color:var(--muted);font-weight:400;font-size:13px}
+.sf-form{padding:24px 26px}
+.sf-grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.sf-fs{border:0;padding:0;margin:6px 0 16px}
+.sf-fs legend{font-size:14px;font-weight:600;padding:0;margin-bottom:6px}
+.sf-pills,.sf-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sf-pill,.sf-chip,.sf-segbtn{position:relative;cursor:pointer}
+.sf-pill input,.sf-chip input,.sf-segbtn input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sf-pill span,.sf-chip span{display:inline-block;border:1px solid #b9c0ca;border-radius:999px;padding:6px 14px;font-size:15px;background:#fff;transition:background .12s,border-color .12s}
+.sf-pill:hover span,.sf-chip:hover span,.sf-segbtn:hover span{border-color:var(--red)}
+.sf-pill input:checked+span,.sf-chip input:checked+span{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.sf-pill input:focus-visible+span,.sf-chip input:focus-visible+span,.sf-segbtn input:focus-visible+span{outline:3px solid #f2a3b1;outline-offset:2px}
+.sf-chip span{padding:5px 12px;font-size:14px;min-width:44px;text-align:center}
+.sf-seg{display:inline-flex;flex-wrap:wrap;border:1px solid #b9c0ca;border-radius:10px;overflow:hidden;background:#fff}
+.sf-segbtn span{display:block;padding:8px 16px;font-size:15px;border-right:1px solid #e3e6ea}
+.sf-segbtn:last-child span{border-right:0}
+.sf-segbtn input:checked+span{background:var(--red);color:#fff;font-weight:600}
+.sf-form textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:10px;border:1px solid #cfd4dc;border-radius:8px;resize:vertical}
+.sf-form select{background:#fff}
+.sf-count{text-align:right;margin:-6px 0 8px}
+.sf-invalid{outline:2px solid var(--bad);outline-offset:2px;border-radius:8px}
+input.sf-invalid,textarea.sf-invalid{border-color:var(--bad)!important;outline:none}
+.sf-hp{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+.sf-done{text-align:center;padding:40px 26px}
+.sf-done h2{font-size:22px;margin:12px auto;max-width:620px}
+.sf-done .btn-row{justify-content:center}
+.sf-check{width:60px;height:60px;border-radius:50%;background:var(--ok-soft);color:var(--ok);font-size:32px;line-height:60px;margin:0 auto}
+@media (max-width:640px){
+  .sf-grid2{grid-template-columns:1fr}
+  .sf-form{padding:18px 16px}
+  .sf-seg{display:flex;flex-direction:column;width:100%}
+  .sf-segbtn span{border-right:0;border-bottom:1px solid #e3e6ea}
+  .sf-segbtn:last-child span{border-bottom:0}
+}
+.sfa-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.sfa-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 6px}
+.sfa-kpi{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.sfa-kpi b{display:block;font-size:30px;line-height:1.1}
+.sfa-kpi span{font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.sfa-kpi.bad b{color:var(--bad)} .sfa-kpi.warn b{color:var(--warn)} .sfa-kpi.new b{color:var(--t2)}
+.sfa-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin:0 0 14px}
+.sfa-shown{margin-left:auto;padding-bottom:6px}
+.sfa-list{display:grid;gap:12px}
+.sfa-item{padding:16px 18px;border-left:4px solid var(--t2)}
+.sfa-item.st-reviewed{border-left-color:var(--warn)}
+.sfa-item.st-addressed{border-left-color:var(--ok);opacity:.92}
+.sfa-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sfa-tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.sfa-tag{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:#eef0f3;color:#3b4552}
+.sfa-tag.bad{background:var(--bad-soft);color:var(--bad)} .sfa-tag.warn{background:var(--warn-soft);color:var(--warn)} .sfa-tag.ok{background:var(--ok-soft);color:var(--ok)}
+.sfa-tag.period{background:#eef4fa;color:var(--t2)}
+.sfa-comments{white-space:pre-wrap;margin:6px 0 12px}
+.sfa-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;border-top:1px solid var(--line);padding-top:10px}
+.sfa-note-l{flex:1 1 240px}.sfa-note-l input{width:100%}
+@media (max-width:640px){ .sfa-kpis{grid-template-columns:repeat(2,1fr)} }

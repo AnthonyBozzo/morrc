@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotation schedule feedback · MORRC</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="" data-page="schedule-feedback">
+<main id="main">
+  <div class="page-hero"><div class="wrap narrow">
+    <div class="kicker">McGill Orthopaedic Surgery · Staff feedback</div>
+    <h1 id="sf-title">2027–28 Rotation Schedule feedback</h1>
+    <p class="sub" style="margin-bottom:0">This form collects feedback from McGill Orthopaedic Surgery staff on the <strong id="sf-ver-label">2027–28 Rotation Schedule (v11)</strong> attached to Dr. Bozzo's email. Your comments go directly to the McGill Orthopaedics scheduling team.</p>
+  </div></div>
+  <section class="block" style="padding-top:24px"><div class="wrap narrow" id="sf-root">
+    <form class="card sf-form" id="sf-form" novalidate>
+      <p class="small muted" style="margin-top:0">Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
+
+      <div class="sf-grid2">
+        <label class="field" for="sf-name">Your name <span class="req" aria-hidden="true">*</span>
+          <input id="sf-name" name="staff_name" type="text" autocomplete="name" maxlength="120" required></label>
+        <label class="field" for="sf-email">Email <span class="opt">(optional, in case we need to clarify or follow up)</span>
+          <input id="sf-email" name="staff_email" type="email" autocomplete="email" maxlength="200"></label>
+      </div>
+
+      <fieldset class="sf-fs"><legend>Hospital site <span class="req" aria-hidden="true">*</span></legend>
+        <div class="sf-pills" id="sf-site" role="radiogroup" aria-label="Hospital site"></div></fieldset>
+
+      <label class="field" for="sf-service">Service / subspecialty <span class="opt">(optional)</span>
+        <select id="sf-service" name="service"></select></label>
+
+      <fieldset class="sf-fs"><legend>Overall impression of <span class="sf-ver">v11</span> <span class="req" aria-hidden="true">*</span></legend>
+        <div class="sf-seg" id="sf-impression" role="radiogroup" aria-label="Overall impression"></div></fieldset>
+
+      <fieldset class="sf-fs"><legend>Priority <span class="req" aria-hidden="true">*</span></legend>
+        <div class="sf-seg" id="sf-priority" role="radiogroup" aria-label="Priority"></div></fieldset>
+
+      <fieldset class="sf-fs"><legend>Specific period(s) affected <span class="opt">(optional)</span></legend>
+        <div class="sf-chips" id="sf-periods" role="group" aria-label="Periods affected"></div></fieldset>
+
+      <label class="field" for="sf-comments">Feedback or suggested changes <span class="req" aria-hidden="true">*</span>
+        <textarea id="sf-comments" name="comments" rows="7" maxlength="5000" required placeholder="Describe the issue and, if possible, the change you would suggest."></textarea></label>
+      <div class="small muted sf-count"><span id="sf-count">0</span> / 5000</div>
+
+      <div class="sf-hp" aria-hidden="true"><label>Website<input type="text" name="website_url" id="sf-website" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="form-msg" id="sf-msg" role="alert"></div>
+      <div class="btn-row"><button class="btn" type="submit" id="sf-submit">Submit feedback</button></div>
+      <p class="small muted" style="margin-bottom:0">Please don't include patient information. Your name and any email you provide are visible only to the scheduling team.</p>
+    </form>
+
+    <div class="card sf-done" id="sf-done" hidden tabindex="-1">
+      <div class="sf-check" aria-hidden="true">✓</div>
+      <h2>Thank you — your feedback has been recorded for the McGill Orthopaedics scheduling team</h2>
+      <p class="muted">You can submit another comment if you have additional feedback.</p>
+      <div class="btn-row"><button class="btn secondary" type="button" id="sf-again">Submit another comment</button></div>
+    </div>
+  </div></section>
+</main>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/schedule-feedback.js"></script>
+</body>
+</html>
